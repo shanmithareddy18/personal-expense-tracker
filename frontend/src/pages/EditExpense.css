@@ -1,0 +1,260 @@
+
+.edit-expense-page {
+  min-height: 100vh;
+  background: #f5f6fa;
+  padding: 45px 20px;
+}
+
+.edit-form-container {
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.edit-back-button {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  border: none;
+  background: transparent;
+  color: #555;
+  font-size: 14px;
+  cursor: pointer;
+  margin-bottom: 28px;
+}
+
+.edit-heading {
+  margin-bottom: 28px;
+}
+
+.edit-icon {
+  width: 55px;
+  height: 55px;
+  background: #e8eaff;
+  color: #5145cd;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 14px;
+  margin-bottom: 15px;
+}
+
+.edit-heading h1 {
+  font-size: 28px;
+  color: #20243a;
+  margin-bottom: 8px;
+}
+
+.edit-heading p {
+  color: #777;
+  font-size: 14px;
+}
+
+.edit-expense-form {
+  background: white;
+  padding: 32px;
+  border-radius: 16px;
+  box-shadow: 0 5px 25px rgba(0, 0, 0, 0.05);
+}
+
+.edit-form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  margin-bottom: 22px;
+  flex: 1;
+}
+
+.edit-form-group label {
+  font-size: 14px;
+  font-weight: 600;
+  color: #34384c;
+}
+
+.edit-form-group input,
+.edit-form-group select,
+.edit-form-group textarea {
+  width: 100%;
+  padding: 13px;
+  border: 1px solid #dedfe7;
+  border-radius: 8px;
+  font-size: 14px;
+  outline: none;
+  background: white;
+  font-family: inherit;
+  box-sizing: border-box;
+}
+
+.edit-form-group input:focus,
+.edit-form-group select:focus,
+.edit-form-group textarea:focus {
+  border-color: #6558e8;
+  box-shadow: 0 0 0 3px rgba(101, 88, 232, 0.1);
+}
+
+.edit-form-group textarea {
+  resize: vertical;
+}
+
+.edit-form-row {
+  display: flex;
+  gap: 20px;
+}
+
+.edit-form-error {
+  background: #fff0f0;
+  color: #d32f2f;
+  padding: 12px;
+  border-radius: 8px;
+  font-size: 14px;
+  margin-bottom: 20px;
+}
+
+.edit-form-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  margin-top: 10px;
+}
+
+.edit-cancel-button,
+.edit-save-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 12px 20px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.edit-cancel-button {
+  background: white;
+  border: 1px solid #ddd;
+  color: #555;
+}
+
+.edit-save-button {
+  background: #5b50d6;
+  color: white;
+  border: none;
+}
+
+.edit-save-button:hover {
+  background: #4539bd;
+}
+
+.edit-save-button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+@media (max-width: 600px) {
+  .edit-expense-form {
+    padding: 22px;
+  }
+
+  .edit-form-row {
+    flex-direction: column;
+    gap: 0;
+  }
+
+  .edit-form-actions {
+    flex-direction: column-reverse;
+  }
+
+  .edit-cancel-button,
+  .edit-save-button {
+    width: 100%;
+  }
+}
+.transaction-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.export-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 9px 14px;
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.export-button:hover {
+  background: #1d4ed8;
+}
+
+.export-button:disabled {
+  background: #9ca3af;
+  cursor: not-allowed;
+}
+
+/* =================================
+   EDIT EXPENSE - DARK MODE
+================================= */
+
+body.dark-mode .edit-expense-page {
+  background: #111827;
+  color: #f9fafb;
+}
+
+body.dark-mode .edit-expense-form {
+  background: #1f2937;
+  box-shadow: 0 5px 25px rgba(0, 0, 0, 0.2);
+}
+
+body.dark-mode .edit-back-button {
+  color: #cbd5e1;
+}
+
+body.dark-mode .edit-heading h1 {
+  color: #f9fafb;
+}
+
+body.dark-mode .edit-heading p {
+  color: #9ca3af;
+}
+
+body.dark-mode .edit-icon {
+  background: #374151;
+  color: #c4b5fd;
+}
+
+body.dark-mode .edit-form-group label {
+  color: #e5e7eb;
+}
+
+body.dark-mode .edit-form-group input,
+body.dark-mode .edit-form-group select,
+body.dark-mode .edit-form-group textarea {
+  background: #374151;
+  color: #f9fafb;
+  border-color: #4b5563;
+}
+
+body.dark-mode .edit-form-group input::placeholder,
+body.dark-mode .edit-form-group textarea::placeholder {
+  color: #9ca3af;
+}
+
+body.dark-mode .edit-cancel-button {
+  background: #374151;
+  color: #f9fafb;
+  border-color: #4b5563;
+}
+
+body.dark-mode .edit-form-error {
+  background: #7f1d1d;
+  color: #fecaca;
+}
