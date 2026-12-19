@@ -82,16 +82,6 @@ personal-expense-tracker/
 │   ├── package.json
 │   └── vite.config.js
 │
-├── screenshots/
-│   ├── 01-dashboard.png
-│   ├── 02-recent-transactions.png
-│   ├── 03-add-expense.png
-│   ├── 04-edit-expense.png
-│   ├── 05-monthly-budget.png
-│   ├── 06-dark-mode.png
-│   ├── 07-csv-export.png
-│   └── 08-postman-api.png
-│
 ├── README.md
 ├── TESTING.md
 └── .gitignore
@@ -169,7 +159,7 @@ npm run dev
 
 Open the frontend URL displayed in your terminal, usually:
 
-`http://localhost:5173/`
+`http://localhost:5174/`
 
 ## API Endpoints
 
@@ -202,32 +192,6 @@ The application has been tested manually for:
 - Responsive layout.
 
 Refer to [TESTING.md](TESTING.md) for the testing checklist.
-
-## Screenshots
-
-### 1. Dashboard
-![Dashboard](screenshots/01-dashboard.png)
-
-### 2. Recent Transactions
-![Recent Transactions](screenshots/02-recent-transactions.png)
-
-### 3. Add Expense
-![Add Expense](screenshots/03-add-expense.png)
-
-### 4. Edit Expense
-![Edit Expense](screenshots/04-edit-expense.png)
-
-### 5. Monthly Budget
-![Monthly Budget](screenshots/05-monthly-budget.png)
-
-### 6. Dark Mode
-![Dark Mode](screenshots/06-dark-mode.png)
-
-### 7. CSV Export
-![CSV Export](screenshots/07-csv-export.png)
-
-### 8. Postman API
-![Postman API](screenshots/08-postman-api.png)
 
 ## Future Enhancements
 
