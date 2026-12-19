@@ -159,7 +159,7 @@ npm run dev
 
 Open the frontend URL displayed in your terminal, usually:
 
-`http://localhost:5174/`
+`http://localhost:5173/`
 
 ## API Endpoints
 
